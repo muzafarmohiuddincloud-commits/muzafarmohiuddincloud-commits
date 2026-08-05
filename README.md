@@ -1,16 +1,23 @@
-## Hi there 👋
+# 👋 Hi, I'm Muzafar Mohiuddin
 
-<!--
-**muzafarmohiuddincloud-commits/muzafarmohiuddincloud-commits** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 📊 Aspiring Data Analyst
 
-Here are some ideas to get you started:
+I'm a BCA student passionate about data analytics and solving real-world problems with data.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Currently Learning
+- Microsoft Excel
+- SQL
+- Python
+- NumPy
+- Pandas
+- Power BI
+- Statistics
+
+### 🎯 My Goal
+To become a Data Analyst by building real-world projects and continuously improving my skills.
+
+### 📂 Projects
+Coming soon...
+
+### 📫 Connect with me
+- GitHub: https://github.com/muzafarmohiuddincloud-commits
