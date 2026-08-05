@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="./banner.jpeg" width="100%">
+</p>
 # 👋 Hi, I'm Muzafar Mohiuddin
 
 ## 📊 Aspiring Data Analyst
